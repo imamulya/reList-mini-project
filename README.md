@@ -39,7 +39,7 @@ From books and electronics to clothing and everyday essentials, the idea is to g
 | CSS3 | Styling |
 | JavaScript (ES6+) | Functionality |
 
-## Run Locally
+## Run Locally:
 
 **1. Clone the repository**
 
