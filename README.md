@@ -39,7 +39,56 @@ From books and electronics to clothing and everyday essentials, the idea is to g
 | CSS3 | Styling |
 | JavaScript (ES6+) | Functionality |
 
-## Run Locally:
+## Current Features
+
+### Authentication
+
+- Create an account using your name, email address and password.
+- Sign in using registered credentials.
+- Firebase email verification to validate user accounts.
+- Restricted marketplace access for users who have not verified their email.
+- Secure sign-out functionality.
+
+### Marketplace
+
+- Browse products listed by other users.
+- Search for products.
+- Filter products by category.
+- View product descriptions, prices, condition and seller information.
+- List new products with a name, description, price, category and condition.
+- Upload product images with automatic image compression.
+- Track product availability and listing status.
+
+### Buying and Exchanges
+
+- Buy available products listed by other users.
+- Make bargain offers on listed products.
+- Accept or reject incoming offers.
+- Request exchanges by offering one of your own listed products.
+- Accept or reject incoming exchange requests.
+- Track the status of purchases, offers and exchanges.
+
+### My Space
+
+A personal dashboard that allows users to manage their marketplace activity.
+
+- **My Listings:** View products listed by you.
+- **My Purchases:** View products you have purchased.
+- **Incoming Requests:** Manage bargain offers and exchange requests received from other users.
+- **Sent Requests:** Track offers and exchange requests submitted by you.
+
+## Getting Started
+
+ReList uses Firebase for authentication and database operations. Since the application uses JavaScript ES modules, it needs to be run through a local development server rather than opening the HTML files directly.
+
+### Prerequisites
+
+- A modern web browser.
+- A code editor such as Visual Studio Code.
+- A local development server (such as the VS Code Live Server extension).
+- A Firebase project.
+
+### Running Locally
 
 **1. Clone the repository**
 
@@ -47,8 +96,34 @@ From books and electronics to clothing and everyday essentials, the idea is to g
 git clone https://github.com/imamulya/reList-mini-project.git
 ```
 
-**2. Open the downloaded folder.**
+**2. Open the project folder**
 
-**3. Open `index.html` in your browser.**
+Open the downloaded folder in Visual Studio Code or your preferred code editor.
 
----
+**3. Start a local development server**
+
+Using the VS Code Live Server extension:
+
+- Install Live Server.
+- Right-click `index.html`.
+- Select **Open with Live Server**.
+
+Alternatively, run the following command from the project directory if Python is installed:
+
+```bash
+python -m http.server 8000
+```
+
+**4. Open the application**
+
+Visit the local address provided by your development server, such as:
+
+```text
+http://localhost:8000
+```
+
+**5. Create an account**
+
+Navigate to the sign-up page, register an account and verify your email address using the verification link sent to your inbox.
+
+Once verified, sign in to access the marketplace.
